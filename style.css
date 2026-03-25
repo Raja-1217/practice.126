@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height:100vh;
+    width: 100vw;
+    box-sizing: border-box;
+    background-color: rgb(255, 255, 255);
+}
+.nav{
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, white 20%, rgb(15, 239, 202) 50%, rgb(248, 248, 248) 80%);
+    box-shadow: inset;
+     box-shadow: 0 4px 20px rgba(5, 5, 5, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+.home{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+.home li a{
+    /* text-decoration: none; */
+    height: 16px;
+    width: 12px;
+    font-size: 19px;
+    font-weight: 500;
+    color: rgba(62, 53, 53, 0.827);
+    transition: all 0.1s;
+}
+ .home li a:hover{
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(93, 78, 78);
+    background-color: rgb(175, 231, 236);
+    border-radius: 10px;
+}
+.social-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin-right: 30px;
+}
+.social-links:hover{
+    font-size: 20px;
+    font-weight: 600;
+}
+.main{
+    height: 83vh;
+    /* background-color: rebeccapurple; */
+    box-shadow: 0 1px 12px rgb(193, 187, 187);
+    
+}
+.main-images{
+    height: 83vh;
+    background:url("https://marketplace.canva.com/EAGTBWHbPz4/1/0/800w/canva-abstract-swimmer-icon-water-rescue-service-logo-MEPu-Tu4geI.jpg");
+    background-repeat: no-repeat;
+    background-size:contain;
+    background-position: center;
+    opacity: 0.6;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+   background: linear-gradient(to right, rgb(172, 239, 226) 10%, white 60%, rgb(180, 236, 240) 100%);
+}
